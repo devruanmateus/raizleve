@@ -1,0 +1,1 @@
+Trabalho de Conclusão de Curso (TCC) do curso Técnico em Informática, consiste em uma plataforma de apoio emocional com vários recursos disponíveis, como: chatbot com IA integrada, testes emocionais, blog e dicas. Implementado em Wordpress com tema customizado em PHP.
