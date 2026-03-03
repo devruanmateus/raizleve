@@ -1,0 +1,37 @@
+/*
+Theme Name: Raizleve
+Author: Ruan Mateus
+Description: Este site é um projeto desenvolvido para o Trabalho de Conclusão de Curso (TCC), com o objetivo de oferecer um espaço seguro e acolhedor para ajudar pessoas que enfrentam desafios como ansiedade e depressão. Aqui, buscamos promover o autoconhecimento, apoio emocional e ferramentas para uma jornada de bem-estar.
+Version: 1.0
+*/
+
+/* Global */
+@import './css/global/global.css';
+@import './css/global/header.css';
+@import './css/global/footer.css';
+
+/* Utilidades */
+@import './css/utilidades/cores.css';
+@import './css/utilidades/componentes.css';
+
+/* Home */
+@import './css/home/introducao.css';
+@import './css/home/quem-somos.css';
+@import './css/home/sobre-recursos.css';
+@import './css/home/posts-recentes.css';
+@import './css/home/citacao.css';
+
+/* Testes */
+@import './css/testes/apresentacao.css';
+@import './css/testes/teste-introducao.css';
+@import './css/testes/teste.css';
+
+/* Blog */
+@import './css/blog/blog.css';
+@import './css/blog/blog-post.css';
+
+/* Lista de hábitos saudáveis */
+@import './css/habits/habits.css';
+
+/* Desabafo Anônimo */
+@import './css/desabafo/desabafo.css';

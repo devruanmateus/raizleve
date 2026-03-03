@@ -1,0 +1,93 @@
+.artigo-bg {
+  margin-top: 80px;
+  margin-bottom: 200px;
+}
+
+.artigo {
+  width: 853px;
+}
+
+.title-artigo {
+  margin-bottom: 12px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 2.25rem;
+}
+
+.info-artigo {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  margin-bottom: 20px;
+}
+
+.info-artigo p, .info-artigo span {
+  font-family: 'Roboto', sans-serif;
+}
+
+.tempo-leitura {
+  display: flex;
+  gap: 4px;
+}
+
+.desc-artigo {
+  margin-bottom: 20px;
+  font-family: 'Roboto', sans-serif;
+  margin-bottom: 20px;
+}
+
+.imagem-artigo {
+  width: 100%;
+  background: beige;
+  margin-bottom: 40px;
+}
+
+.imagem-artigo img {
+  width: 100%;
+  height: 355px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 4px;
+}
+
+.artigo-content p {
+  font-family: 'Roboto', sans-serif;
+}
+
+.artigo-content h2, .artigo-content h3, .artigo-content h4, .artigo-content h5, .artigo-content h6 {
+  font-family: 'Poppins', sans-serif;
+  margin-top: 32px;
+  margin-bottom: 12px;
+}
+
+.artigo-content p:not(:last-child) {
+  margin-bottom: 12px;
+}
+
+.artigo-content a {
+  color: var(--b7);
+  font-family: 'Roboto', sans-serif;
+}
+
+.artigo-content a:hover {
+  font-weight: 600;
+}
+
+.artigo-content ul {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  list-style-type: circle;
+  list-style-position: inside;
+}
+
+.artigo-content li {
+  font-family: 'Roboto', sans-serif;
+}
+
+@media (max-width: 960px) { 
+  .artigo {
+    display: flex;
+    flex-direction: column;
+    width: auto;
+  }
+}

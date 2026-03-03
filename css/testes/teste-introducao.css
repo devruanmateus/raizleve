@@ -1,0 +1,57 @@
+.teste-introducao-bg {
+  margin-top: 120px;
+  margin-bottom: 200px;
+}
+
+.teste-introducao {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.teste-introducao h2 {
+  font-size: 3rem;
+  font-weight: 600;
+  font-family: 'Poppins', sans-serif;
+  font-size: 2.5rem;
+}
+
+.teste-introducao p {
+  font-size: 1.5rem;
+  font-family: 'Roboto', sans-serif;
+  max-width: 60ch;
+}
+
+.instrucoes-teste {
+  font-size: 1.5rem;
+  font-family: 'Roboto', sans-serif;
+}
+
+.select-teste {
+  display: flex;
+  flex-direction: column;
+}
+
+.select-teste label {
+  color: var(--b7);
+  font-size: 1.5rem;
+}
+
+.btn-comecar-teste {
+  align-self: start;
+  margin-top: 32px;
+}
+
+@media (max-width: 800px) {
+  .teste-introducao-bg {
+    margin-top: 80px;
+  }
+
+  .teste-introducao h2 {
+    font-size: 2.25rem;
+  }
+
+  .teste-introducao p, .instrucoes-teste, .select-teste label {
+    font-size: 1.25rem;
+  } 
+}

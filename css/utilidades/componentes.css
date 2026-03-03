@@ -1,0 +1,91 @@
+.botao {
+  padding: 10px;
+  font-size: 1rem;
+  background: linear-gradient(to top, var(--b2), var(--b3));
+  border: none;
+  color: var(--b7);
+  cursor: pointer;
+  font-weight: 700;
+  font-family: 'Roboto', sans-serif;
+}
+
+.botao:hover {
+  background: linear-gradient(to left, var(--b2), var(--b3));
+}
+
+input[type="radio"] {
+  display: none;
+}
+
+label {
+  align-items: center;
+  font-size: 16px;
+}
+
+/* Estilizando o círculo externo */
+label .custom-radio {
+  width: 20px;
+  height: 20px;
+  background: var(--b3);
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s;
+  flex-shrink: 0;
+
+}
+
+/* Criando o círculo interno quando selecionado */
+input[type="radio"]:checked + .custom-radio::after {
+  content: "";
+  width: 10px;
+  height: 10px;
+  background-color: var(--b6);
+  border-radius: 50%;
+}
+
+/* Área para envio de mensagens no chatbot */
+.sendmessage-area {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 32px 0;
+  align-items: stretch;
+}
+
+.message {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid var(--b2);
+  border-radius: 4px 0 0 4px;
+  background: var(--b1);
+  color: var(--b7);
+  font-family: 'Roboto', sans-serif;
+  font-size: 1rem;
+  outline: none;
+  resize: none;
+}
+
+.ai-container {
+  max-width: 100%;
+}
+
+.chat {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  max-height: 500px;
+  background-color: var(--b1);
+  border: 1px solid var(--b2);
+  border-radius: 8px;
+  padding: 18px;
+  overflow-y: auto;
+  scrollbar-width: h;
+}
+
+.msg {
+  white-space: normal;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+}

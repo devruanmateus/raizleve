@@ -1,0 +1,31 @@
+:root {
+  --b1: #F4FCFD;
+  --b2: #DBF0F5;
+  --b3: #BFE4EC;
+  --b4: #9CCAD4;
+  --b5: #74ACB8;
+  --b6: #41818F;
+  --b7: #216270;
+}
+
+.b1 {
+  color: #D9D9D9;
+}
+.b2 {
+  color: #DBF0F5;
+}
+.b3 {
+  color: #BFE4EC;
+}
+.b4 {
+  color: #9CCAD4;
+}
+.b5 {
+  color: #74ACB8;
+}
+.b6 {
+  color: #41818F;
+}
+.b7 {
+  color: #216270;
+}

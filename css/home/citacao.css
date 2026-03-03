@@ -1,0 +1,58 @@
+.motivacao-bg {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.imagem-motivacao {
+  display: flex;
+}
+
+.imagem-motivacao img {
+  object-fit: cover;
+  object-position: center;
+}
+
+.citacao-content {
+  margin-top: auto;
+  padding-top: 80px;
+  margin-bottom: 80px;
+  padding-left: 40px;
+  padding-right: 20px;
+}
+
+.citacao-content img {
+  margin-bottom: 12px;
+}
+
+.citacao {
+  font-family: 'Poppins', sans-serif;
+  font-size: 2rem;
+  font-weight: 600;
+  margin-bottom: 20px;
+  max-width: 26ch;
+}
+
+.autor-citacao {
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.citacao-bg {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  background: var(--b2);
+}
+
+@media (max-width: 800px) {
+  .citacao {
+    font-size: 1.6rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .motivacao-bg {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+}

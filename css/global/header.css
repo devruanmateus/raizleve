@@ -1,0 +1,129 @@
+.hidden {
+  display: none;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: 'Poppins', sans-serif;
+  margin-top: 40px;
+}
+
+.nav-header {
+  position: relative;
+}
+
+.nav-header-links {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  font-weight: 500;
+  font-size: 1.25rem;
+}
+
+.nav-header-links a {
+  color: var(--b7);
+  font-size: 1.25rem;
+  font-weight: 600;
+  font-family: 'Poppins', sans-serif;
+}
+
+
+.btn-recursos-desktop {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 1.25rem;
+  font-weight: 600;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--b7);
+}
+
+.linha-header {
+  width: 100%;
+  background: var(--b2);
+  height: 4px;
+  margin-top: 40px;
+}
+
+.menu-mobile, .nav-header-responsivo {
+  display: none;
+}
+
+.drop-recursos {
+  width: 190px;
+  position: absolute;
+  background: var(--b1);
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  margin-top: 16px;
+  right: 0;
+}
+
+.links-recursos {
+  display: flex;
+  flex-direction: column;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.links-recursos li:not(:last-child) {
+  margin-bottom: 8px;
+}
+
+.links-recursos a {
+  display: block;
+  color: var(--b7);
+  font-size: 1.15rem;
+  padding: 12px 8px;
+  border-radius: 5px;
+  transition: background 0.3s ease;
+}
+
+.links-recursos a:hover {
+  background: var(--b2);
+}
+
+
+@media (max-width: 800px) {
+  .btn-recursos-mobile {
+    display: block;
+    background: none;
+    border: none;
+    cursor: pointer;
+  }
+
+  .nav-header {
+    display: none;
+  }
+
+  .nav-header-responsivo {
+    display: flex;
+    gap: 32px;
+    align-items: center;
+  }
+
+  .nav-header-responsivo a {
+    font-size: 1.25rem;
+    color: var(--b7);
+    font-family: 'Poppins', sans-serif;
+  }
+
+  .drop-recursos-mobile {
+    position: absolute;
+    background: var(--b1);
+    width: 50%;
+    right: 0;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  }
+  
+  .drop-recursos-mobile .links-recursos a {
+    border-radius: 0;
+    padding: 16px;
+    width: 100%;
+  }
+}

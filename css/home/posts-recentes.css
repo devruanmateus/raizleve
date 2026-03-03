@@ -1,0 +1,93 @@
+.posts-recentes-bg {
+  margin-top: 120px;
+  background: var(--b7);
+  padding: 40px 0;
+}
+
+.lista-posts {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  overflow: hidden;
+  gap: 40px;
+  overflow-x: auto;
+}
+
+.posts-recentes h2 {
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+  font-size: 2.5rem;
+  font-weight: 600;
+  margin-bottom: 32px;
+}
+
+.imagem-post {
+  display: flex;
+  height: 250px;
+}
+
+.posts {
+  width: 295px;
+}
+
+.imagem-post img {
+  object-fit: cover;
+  width: 100%;
+  object-position: center;
+  border-radius: 4px 4px 0px 0px;
+}
+
+.posts-info {
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  background: var(--b1);
+  border-radius: 0px 0px 4px 4px;
+}
+
+.titulo-post {
+  margin-bottom: 12px;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  font-size: 1rem;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  line-height: 1.5em;
+}
+
+.data-post {
+  font-family: 'Roboto', sans-serif;
+  margin-bottom: 32px;
+}
+
+.ler-mais {
+  display: flex;
+  gap: 4px;
+  align-self: flex-start;
+  margin-top: auto;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--b7);
+  cursor: pointer;
+  font-family: 'Poppins', sans-serif;
+}
+
+.ler-mais:hover, .titulo-post:hover {
+  color: var(--b6);
+}
+
+@media (max-width: 800px) {
+  .posts-recentes-bg {
+    margin-top: 80px;
+  }
+
+  .posts-recentes h2 {
+    font-size: 2.25rem;
+  }
+
+  .posts {
+    width: 230px;
+  }
+}

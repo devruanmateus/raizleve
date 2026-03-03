@@ -1,0 +1,77 @@
+.footer-bg {
+  background: var(--b7);
+  padding: 32px 0;
+}
+
+.marca {
+  display: flex;
+  flex-direction: column;
+}
+
+.footer {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 152px;
+  height: 400px;
+}
+
+.logotipo p {
+  width: 295px;
+  margin-top: 20px;
+  font-size: 0.875rem;
+  font-weight: 400;
+  font-family: 'Roboto', sans-serif;
+}
+
+.logotipo a {
+  margin-bottom: 20px;
+}
+
+.copy {
+  grid-column: 1;
+  margin-top: auto;
+  font-size: 0.875rem;
+  font-weight: 500;
+  font-family: 'Poppins', sans-serif;
+}
+
+.recursos h2 {
+  margin-bottom: 12px;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.rec-emergency {
+  list-style-type: disc;
+  list-style-position: inside;
+}
+
+.recursos h2.b1:nth-of-type(2) {
+  margin-top: 20px;
+}
+
+.links-footer {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  font-family: 'Roboto', sans-serif;
+}
+
+.links-footer a {
+  font-family: 'Roboto', sans-serif;
+}
+
+.links-footer a:hover {
+  text-decoration: underline;
+  font-weight: 500;
+}
+
+@media (max-width: 800px) {
+  .footer {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 60px;
+    height: auto;
+  }
+
+}

@@ -1,0 +1,34 @@
+.apresentacao-bg {
+  margin-top: 80px;
+}
+
+.apresentacao {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.apresentacao h1 {
+  text-align: center;
+  font-size: 3rem;
+  font-weight: 700;
+  font-family: 'Poppins', sans-serif;
+  max-width: 25ch;
+  margin-bottom: 16px;
+}
+
+.apresentacao p {
+  font-size: 1.5rem;
+  font-family: 'Roboto', sans-serif;
+  text-align: center;
+}
+
+@media (max-width: 800px) {
+  .apresentacao h1 {
+    font-size: 2.25rem;
+  }
+
+  .apresentacao p {
+    font-size: 1.125rem;
+  }
+}

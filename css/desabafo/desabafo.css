@@ -1,0 +1,64 @@
+.introducao-desabafo-bg {
+  margin-top: 80px;
+  margin-bottom: 60px;
+}
+
+.introducao-desabafo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.introducao-desabafo h1 {
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+  font-size: 3rem;
+  max-width: 20ch;
+  margin-bottom: 16px;
+}
+
+.introducao-desabafo p {
+  text-align: center;
+  max-width: 70ch;
+  font-family: 'Roboto', sans-serif;
+  font-size: 1.5rem;
+}
+
+.btn-desabafo {
+  border-radius: 0 4px 4px 0;
+}
+
+.response-desabafo {
+  align-self: flex-start;
+  background-color: var(--b7);
+  color: var(--b1);
+  padding: 12px;
+  border-radius: 12px;
+  font-family: 'Roboto', sans-serif;
+  max-width: 70%;
+}
+
+.msg {
+  align-self: flex-end;
+  background-color: var(--b2);
+  padding: 12px;
+  border-radius: 12px;
+  font-family: 'Roboto', sans-serif;
+  max-width: 100%;
+}
+
+@media (max-width: 960px) {
+  .ai-container {
+    width: auto;
+  }
+}
+
+@media (max-width: 800px) {
+  .introducao-desabafo h1 {
+    font-size: 2.5rem;
+  }
+
+  .introducao-desabafo p {
+    font-size: 1.25rem;
+  }
+}
